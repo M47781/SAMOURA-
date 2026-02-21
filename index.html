@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samouraï Alger - Asian Luxury</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+
+        body{
+            font-family:'Poppins',sans-serif;
+            min-height:100vh;
+            overflow-x:hidden;
+            /* Background dégradé bleu nuit pour éviter le noir total */
+            background: linear-gradient(135deg, #1a1c2c 0%, #4a1919 100%);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+        }
+
+        .container{
+            width:100%;
+            max-width:480px;
+            /* Fond gris anthracite bleuté */
+            background: rgba(44, 48, 60, 0.95);
+            border: 2px solid #d4af37;
+            border-radius:30px;
+            padding:40px 25px;
+            text-align:center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+
+        .logo{
+            width:120px;
+            height:120px;
+            object-fit:contain;
+            margin-bottom:15px;
+            filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));
+        }
+
+        h1{
+            font-family:'Playfair Display', serif;
+            font-size:26px;
+            color:#ffffff;
+            letter-spacing:3px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: #d4af37;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .bio{ color:#e0e0e0; font-size:13px; margin-bottom:25px; line-height:1.6; }
+
+        /* 🍣 Carousel Images */
+        .carousel{
+            width:100%;
+            overflow:hidden;
+            border-radius:15px;
+            margin-bottom:25px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .track{
+            display:flex;
+            animation:scroll 25s linear infinite;
+        }
+
+        .track img{
+            width:220px;
+            height:150px;
+            object-fit:cover;
+            margin-right:10px;
+            border-radius:10px;
+        }
+
+        @keyframes scroll{
+            0%{transform:translateX(0);}
+            100%{transform:translateX(-50%);}
+        }
+
+        /* ⛩️ Boutons Style non-noir */
+        .btn{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:12px;
+            margin:12px 0;
+            padding:15px 20px;
+            border-radius:12px;
+            text-decoration:none;
+            font-size:14px;
+            font-weight:500;
+            color:white;
+            /* Bleu-gris sombre au lieu de noir */
+            background: #3a415a;
+            border:1px solid rgba(255,255,255,0.1);
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#ffffff;
+            color:#1a1c2c;
+            transform: scale(1.02);
+        }
+
+        .btn-gold {
+            border-color: #d4af37;
+            background: #d4af37;
+            color: #1a1c2c;
+            font-weight: 700;
+        }
+
+        .btn-gold:hover {
+            background: #ffffff;
+            border-color: #ffffff;
+            color: #d4af37;
+        }
+
+        .btn img{ width:22px; }
+
+        /* 📍 Map en couleur */
+        .map-section {margin-top:25px;}
+        .map-title {color:#d4af37;font-size:11px;margin-bottom:10px;text-transform:uppercase;}
+        .map-container {
+            width:100%;
+            height:220px;
+            border-radius:15px;
+            overflow:hidden;
+            border:2px solid #d4af37;
+        }
+        .map-container iframe {
+            width:100%;
+            height:100%;
+            border:0;
+        }
+
+        .footer{margin-top:30px;font-size:10px;color:#cbd5e0; letter-spacing: 1px;}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709277/photo_5823529582827605577_x_1_sactnz.png" class="logo">
+    
+    <h1>SAMOURAÏ</h1>
+    <div class="subtitle">Asian Luxury</div>
+    
+    <p class="bio">🍣 Expérience Culinaire Japonaise Authentique<br>📍 Ain Allah, Alger • 📞 05 62 61 49 30</p>
+
+    <div class="carousel">
+        <div class="track">
+            <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709197/photo_5823529582827605578_y_qkh2sw.jpg">
+            <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709197/photo_5823529582827605576_y_m2n8ys.jpg">
+            <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709197/photo_5823529582827605580_y_kja9iw.jpg">
+            <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709196/photo_5823529582827605575_y_arg1wm.jpg">
+            <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709197/photo_5823529582827605579_y_edoaxu.jpg">
+            <img src="https://res.cloudinary.com/dv664dogt/image/upload/v1771709197/photo_5823529582827605578_y_qkh2sw.jpg">
+        </div>
+    </div>
+
+    <a class="btn btn-gold" href="https://lemonegasque.my.canva.site/samourai" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/128/2252/2252438.png">
+        CONSULTER LE MENU
+    </a>
+
+    <a class="btn" href="tel:0562614930">
+        <img src="https://cdn-icons-png.flaticon.com/128/724/724664.png">
+        Appeler & Réserver
+    </a>
+
+    <a class="btn" href="https://www.instagram.com/samourai_restaurant" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/128/2111/2111463.png">
+        Instagram
+    </a>
+
+    <a class="btn" href="https://www.tiktok.com/@lesamouraidz" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/128/3046/3046121.png">
+        TikTok
+    </a>
+
+    <a class="btn" href="https://www.facebook.com/RestaurantLeSamourai" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/128/733/733547.png">
+        Facebook
+    </a>
+
+    <div class="map-section">
+        <p class="map-title">📍 Coopérative Moustakbel, Ain Allah</p>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.6913165827273!2d2.9952101000000004!3d36.753979799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb1001154756b%3A0xb7cef70cca12ec69!2sSamoura%C3%AF%20restaurant!5e0!3m2!1sfr!2sdz!4v1771709583824!5m2!1sfr!2sdz" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+    <div class="footer">侍 LE SAMOURAÏ ALGER • 2026</div>
+</div>
+
+</body>
+</html>
